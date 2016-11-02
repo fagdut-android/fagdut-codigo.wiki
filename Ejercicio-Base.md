@@ -53,9 +53,11 @@ Sin cambios
 
 ### Agrega Actividad: Busqueda Activity
 - Se debe crear una nueva Actividad: BusquedaActivity con el layout asociado correspondiente: activity_busqueda.xml
-- La misma muestra:
-
 - Al hacer click en el boton "Buscar" entonces buscar con el texto ingresado en la lista de elementos guardados en el repositorio.
+- Se desea que se vea de la siguiente forma:
+
+[[res/v1.2.0-SearchActivity.png|align=center]]
+
 
 ### Reglas a aplicar:
 - Si no se encuentra el nombre ingresado, mostrar un Toast comentando la situacion.
