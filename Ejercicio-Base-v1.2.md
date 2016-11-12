@@ -1,6 +1,8 @@
-## v1.2 - Detalle del personaje
+# v1.2 Detalle de personaje y busqueda
 
 En la version v1.2.x aplicaremos la busqueda de personaje y el detalle del mismo, con la correspondiente validación del texto ingresado.
+
+## v1.2.0 - Detalle del personaje
 
 ### Repositorio de datos
 - Crear un nuevo package: data
