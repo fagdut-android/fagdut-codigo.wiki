@@ -8,7 +8,7 @@ El cliente nos pidió que hagamos una app donde un usuario se pueda loguear y ve
 En principio nos pidieron que mediante el login un usuario pueda ver su credencial virtual.
 
 Para ello se necesita:
-- Logo de barcelona: 
+- Logo de barcelona: [ic_barcelona.png](https://raw.githubusercontent.com/wiki/fagdut-android/fagdut-codigo/res/ic_barcelona.png)
 - Color primario: #9C1737
 - Color primario oscuro: 72142E
 - Colr acento: 314F81
