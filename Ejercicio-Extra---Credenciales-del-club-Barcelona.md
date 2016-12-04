@@ -42,5 +42,5 @@ public class Usuario {
 - Si se ingresa un email y password valido, informarlo mediante Toast con mensaje: "Ingreso correcto" y lanzar actividad: HomeActivity
 
 
-Imagen:
+### Imagen:
 [[res/socios_login_activity.png|align=center]]
