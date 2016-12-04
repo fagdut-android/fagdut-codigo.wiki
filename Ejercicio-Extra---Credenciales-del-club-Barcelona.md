@@ -4,8 +4,43 @@ El cliente nos pidió que hagamos una app donde un usuario se pueda loguear y ve
 - Package: com.fcbarcelona.mobile.socios
 - MinSDK: API 21 - Android 5.0 (Lollipop)
 
-## Parte 1: Credencial Virtual
+## LoginActivity
 En principio nos pidieron que mediante el login un usuario pueda ver su credencial virtual.
 
-### LoginActivity
-Actividad inicial de la aplicación, si el usuario esta logueado, entonces no mostrarla.
+Para ello se necesita:
+- Logo de barcelona: 
+- Color primario: #9C1737
+- Color primario oscuro: 72142E
+- Colr acento: 314F81
+
+```xml
+    <color name="colorPrimary">#9C1737</color>
+    <color name="colorPrimaryDark">#72142E</color>
+    <color name="colorAccent">#314F81</color>
+```
+
+### Datos
+Utilizar un arreglo estatico del modelo: Usuario que tiene los siguientes atributos
+
+```java
+public class Usuario {
+  String nombre;
+  String apellido;
+  String sexo;
+  int edad;
+  String email;
+  String password;
+}
+```
+
+### Reglas a aplicar:
+- Si el usuario esta logueado, entonces no mostrar la pantalla y mostrar HomeActivity.
+- Si no se ingresa email, informarlo mediante Toast con mensaje: "Ingrese un email"
+- Si el email no es valido, informarlo mediante Toast con mensaje: "Ingrese un email válido"
+- Si no se ingresa contraseña, informarlo mediante Toast con mensaje: "Ingrese una contraseña"
+- Si se ingresa un email y password invalido, informarlo mediante Toast con mensaje: "Verifique email y contraseña ingresado"
+- Si se ingresa un email y password valido, informarlo mediante Toast con mensaje: "Ingreso correcto" y lanzar actividad: HomeActivity
+
+
+Imagen:
+[[res/socios_login_activity.png|align=center]]
