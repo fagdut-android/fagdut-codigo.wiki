@@ -24,6 +24,7 @@ Utilizar un arreglo estatico del modelo: Usuario que tiene los siguientes atribu
 
 ```java
 public class Usuario {
+  int id;
   String nombre;
   String apellido;
   String sexo;
